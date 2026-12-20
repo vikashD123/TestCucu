@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="0.24" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-10-03T11:41:12.031716700Z">
+<testcase classname="validate tag functinality" name="to validate smoke tag functionality" time="0.011">
+</testcase>
+<testcase classname="validate tag functinality" name="to validate functional tag functionality" time="0.0">
+</testcase>
+</testsuite>

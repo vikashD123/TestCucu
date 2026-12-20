@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="136.092" tests="2" skipped="0" failures="1" errors="0" timestamp="2026-10-07T04:42:13.674729500Z">
+<testcase classname="Feature to check login functionality for heroku app" name="#1.1" time="64.09">
+<failure type="org.openqa.selenium.TimeoutException" message="Expected condition failed: waiting for visibility of element found by By.xpath: //i[@class='icon-2x icon-signout'], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//i[@class='icon-2x icon-signout']&quot;}.
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: '4.49.0', revision: 'bedb24f bedb24f6f703876e7e4c5d506f0d697eb358c720'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 154.0.8037.98, chrome: {chromedriverVersion: 154.0.8037.92 (334b65d254cc..., userDataDir: C:\Users\Vikas\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59653}, goog:processID: 1360, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59653/devtoo..., se:cdpVersion: 154.0.8037.98, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c04293f9e3a7c3c4f53a7c3bd15f6cae">
+<![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.xpath: //i[@class='icon-2x icon-signout'], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//i[@class='icon-2x icon-signout']"}.
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: '4.49.0', revision: 'bedb24f bedb24f6f703876e7e4c5d506f0d697eb358c720'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 154.0.8037.98, chrome: {chromedriverVersion: 154.0.8037.92 (334b65d254cc..., userDataDir: C:\Users\Vikas\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59653}, goog:processID: 1360, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59653/devtoo..., se:cdpVersion: 154.0.8037.98, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c04293f9e3a7c3c4f53a7c3bd15f6cae
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at Stepdef3.Scenario_Outline_Step.logout_option_is_displayed(Scenario_Outline_Step.java:46)
+	at ✽.Logout option is displayed(file:///C:/Users/Vikas/Pictures/LatestJava/TestCucum/src/test/resources/Feature3/ScenarioOutline.feature:7)
+]]>
+</failure>
+<system-out><![CDATA[
+Given user is on herokuapp login page.......................................passed
+When user enter valid abbdik and hjk09797789................................passed
+And click on login button option............................................passed
+Then Logout option is displayed.............................................failed
+]]></system-out>
+</testcase>
+<testcase classname="Feature to check login functionality for heroku app" name="#1.2" time="71.739">
+<system-out><![CDATA[
+Given user is on herokuapp login page.......................................passed
+When user enter valid tomsmith and SuperSecretPassword!.....................passed
+And click on login button option............................................passed
+Then Logout option is displayed.............................................passed
+]]></system-out>
+</testcase>
+</testsuite>

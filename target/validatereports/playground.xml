@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="5.959" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-09-29T11:44:37.523940100Z">
+<testcase classname="Feature to test playground login functionality." name="Validating playground application login funactionality" time="5.671">
+<system-out><![CDATA[
+Given User launch playground application....................................passed
+When enters valid username and password.....................................passed
+And hit the login option....................................................passed
+Then logout option is getting displayed successfully........................passed
+]]></system-out>
+</testcase>
+</testsuite>

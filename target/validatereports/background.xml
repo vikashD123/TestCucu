@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="7.434" tests="2" skipped="0" failures="2" errors="0" timestamp="2026-10-01T12:08:22.261127500Z">
+<testcase classname="Feature to validate background functionality on saucedemo app" name="when user is on home page" time="4.026">
+<failure type="io.cucumber.java.PendingException" message="TODO: implement me">
+<![CDATA[io.cucumber.java.PendingException: TODO: implement me
+	at stepdef2.Backgroundstepdefi.user_enter_user_id_and_pass_id_on_sauce_demo_application(Backgroundstepdefi.java:11)
+	at ✽.User enter userId and passId on sauce demo application(file:///C:/Users/Vikas/Pictures/LatestJava/TestCucum/src/test/resources/Feature2/Background.feature:4)
+]]>
+</failure>
+<system-out><![CDATA[
+Given User enter userId and passId on sauce demo application................pending
+When click on login option of saucedemo.....................................skipped
+Then user is moved to saucedemo home page...................................skipped
+Given user see add to cart option is available..............................skipped
+When user select any item by clicking on add to cart option.................skipped
+Then selected item moved to cart............................................skipped
+]]></system-out>
+</testcase>
+<testcase classname="Feature to validate background functionality on saucedemo app" name="when user click on cart option" time="3.105">
+<failure type="io.cucumber.java.PendingException" message="TODO: implement me">
+<![CDATA[io.cucumber.java.PendingException: TODO: implement me
+	at stepdef2.Backgroundstepdefi.user_enter_user_id_and_pass_id_on_sauce_demo_application(Backgroundstepdefi.java:11)
+	at ✽.User enter userId and passId on sauce demo application(file:///C:/Users/Vikas/Pictures/LatestJava/TestCucum/src/test/resources/Feature2/Background.feature:4)
+]]>
+</failure>
+<system-out><![CDATA[
+Given User enter userId and passId on sauce demo application................pending
+When click on login option of saucedemo.....................................skipped
+Then user is moved to saucedemo home page...................................skipped
+Given user click on cart option.............................................skipped
+Then user should  see item  in the cart.....................................skipped
+]]></system-out>
+</testcase>
+</testsuite>

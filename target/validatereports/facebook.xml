@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="0.268" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-09-28T13:48:29.624428400Z">
+<testcase classname="feature for facebook login functionality" name="facebook login functionality using valid credentials" time="0.031">
+<system-out><![CDATA[
+Given when user is on facebook login page...................................passed
+When user provide valid Facebook userId and PassId..........................passed
+And click on  login option..................................................passed
+Then user is navigated to users profile page................................passed
+]]></system-out>
+</testcase>
+</testsuite>

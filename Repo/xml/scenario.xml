@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="28.767" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-10-16T13:31:04.600046500Z">
+<testcase classname="Feeature to test login functionality of herokuapp" name="Login functionality validation for herokuapp" time="28.432">
+<system-out><![CDATA[
+Given User is on login page for herokuapp...................................passed
+When User type usrname and pwd..............................................passed
+And click the login button..................................................passed
+Then User should be logged in successfully..................................passed
+]]></system-out>
+</testcase>
+</testsuite>

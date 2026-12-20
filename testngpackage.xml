@@ -1,0 +1,21 @@
+	<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite" parallel="true" thread-count="3">
+<parameter name="URL" value="https://opensource-demo.orangehrmlive.com/web/index.php/auth/login"/>
+ <parameter name="user" value="Admin"/>
+ <parameter name="pass" value="admin123"/>
+  <test name="food test">
+  <classes>
+  <class name="testngcucu.Food"/>
+  <class name="testngcucu.Loans"/>
+  <class name="testngcucu.Rent"/>
+  </classes>
+  </test>
+  <test name="parameterized test">
+  <classes>
+  <class name="testngcucu.Parametertest"/>
+  </classes>
+  
+  </test>
+  
+</suite> <!-- Suite -->

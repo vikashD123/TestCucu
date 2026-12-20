@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="5.277" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-10-02T09:07:27.980315800Z">
+<testcase classname="Feature to test login functionality for UTIAPP dempo application" name="Validation of login Functionality for ITIAPP" time="5.084">
+<system-out><![CDATA[
+Given User launch the UTIAPP................................................passed
+When User add username and password to UTIAPP...............................passed
+And clicks on login option in UTIAPP........................................passed
+Then user should be able to login...........................................passed
+]]></system-out>
+</testcase>
+</testsuite>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="15.164" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-10-05T13:24:12.976538500Z">
+<testcase classname="Feature to validate &quot;Background&quot; functionality for cucumber" name="validate user navigated to home successfully" time="6.549">
+<system-out><![CDATA[
+Given user is on orange-hrm login page......................................passed
+When user add userId and passwords details..................................passed
+And hit the login button....................................................passed
+Given user see profile dropdown.............................................passed
+Then user is navigated to home page successfully............................passed
+]]></system-out>
+</testcase>
+<testcase classname="Feature to validate &quot;Background&quot; functionality for cucumber" name="Validate user gets logout successfully" time="8.282">
+<system-out><![CDATA[
+Given user is on orange-hrm login page......................................passed
+When user add userId and passwords details..................................passed
+And hit the login button....................................................passed
+When user click on profile dropdown.........................................passed
+Then user should be move login page successfully............................passed
+]]></system-out>
+</testcase>
+</testsuite>
